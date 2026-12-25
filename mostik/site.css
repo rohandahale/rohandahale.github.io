@@ -179,10 +179,6 @@ footer .brand {font-size:1.25rem}
   .integrations .audio-scope {text-align:left;margin-top:1.7rem}
   .utterance {font-size:1.03rem}
 }
-@media (max-width: 38rem), (hover:none) and (pointer:coarse) {
-  .intro .download:not(.demo-link) {display:none}
-  .download+.demo-link {display:inline-flex}
-}
 @media (max-width: 38rem) {
   header {justify-content:space-between}
   nav {display:none}
